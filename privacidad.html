@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidad | Eternal Bot</title>
+<style>
+:root{color-scheme:light dark;--accent:#5341a2;--soft:#f1edff}
+body{margin:0;font:1.05rem/1.65 system-ui,sans-serif}
+main{max-width:72ch;margin:auto;padding:3rem clamp(1rem,5vw,3rem)}
+h1,h2{line-height:1.2}h1{font-size:clamp(2rem,6vw,3rem);margin:.5rem 0 2rem}
+h2{font-size:1.35rem;margin:2rem 0 .5rem}
+li+li{margin-top:.65rem}
+a{color:var(--accent);text-underline-offset:.18em}
+.date{color:inherit;margin:0}
+@media(prefers-color-scheme:dark){:root{--accent:#c7b9ff;--soft:#30254e}}
+</style>
+</head>
+<body>
+<main>
+<h1>Política de Privacidad de Eternal Bot</h1>
+<h2>Quién opera el bot</h2>
+<p>Eternal Bot es una aplicación de Discord del Clan Eternal operada desde Argentina. El responsable del tratamiento es <strong>Máximo Olivuel</strong>, propietario del bot, con domicilio en José Garibaldi 2258, Argentina. José Lías colabora en la administración del servicio. El contacto para solicitudes de privacidad es <strong>@only_maximus</strong> por mensaje directo en Discord.</p>
+<h2>Qué datos tratamos y para qué</h2>
+<p>Eternal Bot recibe datos de Discord y de tus interacciones con el bot. También intercambia información con la app del Clan Eternal cuando está conectada. El tratamiento depende de los módulos que estén activos y de las funciones que se utilicen.</p>
+<ul>
+<li><strong>Identificación y funcionamiento del servidor.</strong> Identificadores de usuarios, servidores, roles, canales, hilos y mensajes, además de nombres de usuario o de miembro cuando son necesarios para identificar participantes, tramitar acciones o mostrar resultados. El bot procesa comandos y las respuestas o archivos que se le proporcionan para ejecutar funciones.</li>
+<li><strong>Puntos, actividad y gestión del clan.</strong> Saldos y movimientos de puntos, fechas de actividad, avisos y registros de gestión, incluidas licencias. El seguimiento de actividad por mensajes registra el identificador del autor y la fecha del mensaje en el servidor.</li>
+<li><strong>Cumpleaños, eventos y votaciones.</strong> Fecha de cumpleaños si la proporcionas, inscripciones o respuestas a eventos, opciones propuestas y votos asociados al identificador de la persona que vota. Los resultados o las respuestas visibles dependen de la función y su configuración.</li>
+<li><strong>Minecraft y juegos del clan.</strong> Reservas de zonas de Minecraft, fechas y estado de las reservas, y datos de participación y progreso en juegos del bot, como resultados, clasificaciones o saldo virtual.</li>
+<li><strong>Texto a voz.</strong> Si el módulo está activo, el bot procesa texto que se envía para lectura, incluido el chat de voz cuando corresponde. El audio sintetizado puede quedar en una caché. Si se usa el clonado de voz, el bot puede conservar la muestra que la persona sube, el identificador de la voz creada y sus preferencias. Si una voz se publica en un servidor, puede quedar disponible para otros miembros de ese servidor.</li>
+</ul>
+<h2>Dónde se procesan los datos y quién puede recibirlos</h2>
+<ul>
+<li><strong>HYEHOST.</strong> Aloja el bot y sus bases SQLite en una instancia cuya dirección de red corresponde a Ashburn, Virginia, Estados Unidos. El proveedor crea una copia de recuperación del servicio tras cada actualización exitosa desde Git.</li>
+<li><strong>Discord.</strong> Procesa los mensajes, resultados, archivos y audio que el bot publica o reproduce en la plataforma. Pueden acceder las personas con permiso para ver el canal correspondiente. Cuando se habilitan los respaldos, el bot envía copias de sus bases y archivos a un canal de acceso restringido que configura el propietario del bot.</li>
+<li><strong>App del Clan Eternal.</strong> Cuando está conectada, puede recibir identificadores y datos de participantes, puntos, cumpleaños, actividad y licencias, eventos y sus respuestas, resultados de juegos y votaciones. La sincronización técnica incluye votos individuales de votaciones secretas.</li>
+<li><strong>Cartesia.</strong> Recibe el texto que se envía para generar audio, que puede incluir nombres leídos por la función. Si se usa el clonado de voz, recibe la muestra y los datos necesarios para crear la voz. <a href="https://www.cartesia.ai/legal/privacy">Política de Privacidad de Cartesia</a>.</li>
+</ul>
+<h2>Cuánto tiempo se conservan los datos</h2>
+<p>Los registros de puntos y actividad no tienen un plazo automático general de borrado. Se conservan para mantener el historial administrativo del clan hasta que se eliminen.</p>
+<p>En una votación secreta, el bot guarda temporalmente el vínculo entre la persona y su voto para gestionar la votación. No publica ese vínculo en el canal de auditoría de Discord. La purga de la base activa se inicia a las 24 horas del cierre. Si Discord falla al actualizar el mensaje final, la tarea reintenta y, a partir de las 48 horas del cierre, puede borrar el registro aunque la actualización del mensaje siga fallando. El resultado agregado puede permanecer publicado en Discord. La purga de la base activa no fija el plazo de conservación de las copias de Discord ni de la app del clan.</p>
+<p>Si el propietario activa los respaldos, el bot prepara una copia diaria de sus datos y la adjunta en un canal restringido de Discord para recuperar registros del clan, como puntos y actividad. Borra el archivo temporal del servidor al terminar la operación. Las copias publicadas en Discord quedan en el canal hasta que se eliminan. El bot actualmente no programa su eliminación.</p>
+<p>Las copias que crea HYEHOST al actualizar el código se conservan hasta que el propietario las elimina. El espacio para estas copias es limitado. Cuando se llena, puede ser necesario eliminar copias anteriores para completar otra actualización.</p>
+<p>La app del clan conserva información sincronizada para mantener su historial administrativo. Las copias de la app y las copias de seguridad pueden durar más que los registros de la base activa. Puedes incluir estas copias en tu solicitud de eliminación. Desconectar la integración con la app detiene la sincronización, pero los datos que ya se copiaron siguen en los sistemas donde se guardaron.</p>
+<p>HYEHOST rota los registros de ejecución. El bot mantiene una caché de audio generado con un límite de almacenamiento. Las muestras de voz y las voces creadas se administran de forma separada de la caché. Puedes solicitar su eliminación por el canal indicado abajo.</p>
+<h2>Cómo consultar, corregir o eliminar tus datos</h2>
+<p>Envía un mensaje directo en Discord a <strong>@only_maximus</strong>. Indica que tu solicitud es sobre Eternal Bot, qué datos quieres consultar, actualizar, rectificar o eliminar y, si corresponde, el servidor donde usaste el bot. Si hace falta verificar que la solicitud se refiere a tu cuenta, te pediremos la información mínima necesaria por un canal privado.</p>
+<p>En Argentina, puedes consultar cómo ejercer estos derechos o presentar un reclamo ante la Agencia de Acceso a la Información Pública. <a href="https://www.argentina.gob.ar/aaip/datospersonales/derechos">Derechos sobre tus datos personales</a>.</p>
+<p><a href="terminos.html">Condiciones de Servicio de Eternal Bot</a></p>
+</main>
+</body>
+</html>
